@@ -1,7 +1,7 @@
 ---
 name: avto-customer-question-researcher
 description: "Находи повторяющиеся трудности покупателей по реальным вопросам и предлагай способы снять их."
-license: "AutoStudio.io | AS45-C5756D2645EB2AC16822 | AS-1.0 | См. LICENSE.txt"
+license: "AutoStudio.io | AS45-C5756D2645EB2AC16822 | AS-Free-1.0 | См. LICENSE.txt"
 ---
 # AutoStudio.io · Аналитик клиентских обращений
 Находи повторяющиеся трудности покупателей по реальным вопросам и предлагай способы снять их.
@@ -32,4 +32,4 @@ license: "AutoStudio.io | AS45-C5756D2645EB2AC16822 | AS-1.0 | См. LICENSE.txt
 
 ---
 
-© AutoStudio.io · AS45-C5756D2645EB2AC16822 · AS-1.0. Коммерческая работа по договору. Передача и распространение навыка запрещены. См. LICENSE.txt.
+© AutoStudio.io · AS-Free-1.0. Условия бесплатного использования в LICENSE.txt.

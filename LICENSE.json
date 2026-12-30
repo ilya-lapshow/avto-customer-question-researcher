@@ -1,7 +1,7 @@
 {
   "id": "AS45-C5756D2645EB2AC16822",
   "holder": "AutoStudio.io",
-  "edition": "AS-1.0",
+  "edition": "AS-Free-1.0",
   "product": "AutoStudio.io · Аналитик клиентских обращений",
   "agent": "avto-customer-question-researcher",
   "version": "2026.12.15.2",
@@ -10,6 +10,11 @@
   "transfer": false,
   "redistribution": false,
   "sublicensing": false,
-  "licensee": "individual-order",
-  "terms_sha256": "96d8321e5e428c73e39f1584d81125554f765699278380dba12ed003fc9b70c4"
+  "licensee": "public",
+  "terms_sha256": "491651d885742c5c25b66eb614c23a8598f08b032c4ac58c85f213bb712cf081",
+  "personal_use": true,
+  "business_use": true,
+  "fee_required": false,
+  "attribution": true,
+  "resale": false
 }
